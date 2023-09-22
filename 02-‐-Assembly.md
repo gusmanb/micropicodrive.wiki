@@ -6,7 +6,7 @@ First of all, the dessign shows a 7805 regulator, it can be used, but I would en
 
 ![imagen](https://github.com/gusmanb/micropicodrive/assets/4086913/22a8466f-4fbb-4cab-8dc2-2642b97fd680)
 
-Next, the unit is connected to the QL using a flat IDC cable, I wanted to use a male housing with a female connector in the unit but it is also too tall, so when you assemble it you must place two male connectors (the cable is a straight one, 7cm approx., no complications there) and solder one of them directly on the PCB. The other connector goes directly where the microdrives where connected, the IDC connector pins are thin enough to connect in the turned pins.
+Next, the unit is connected to the QL using a flat IDC cable, I wanted to use a male housing with a female connector in the unit but it is also too tall, so when you assemble it you must place two male connectors (the cable is a straight one, 7cm approx., no complications there) and solder one of them directly on the PCB. The other connector goes directly where the microdrives were connected, the IDC connector pins are thin enough to connect in the turned pins.
 
 ![imagen](https://github.com/gusmanb/micropicodrive/assets/4086913/fb9889d6-db52-423b-8778-5ba7c3db5856)
 
